@@ -77,7 +77,7 @@ The intended approach was to retrieve relevant information from the knowledge ba
 
 **Note:** The RAG architecture was part of the development and integration work; its complete production implementation was not finalized.
 
-<img width="350" height="500" alt="Ekran görüntüsü 2025-09-11 150229" src="https://github.com/user-attachments/assets/4b8107ad-b4c6-40a9-8b21-c788c7f80ac9" />
+<img width="500" height="500" alt="Ekran görüntüsü 2025-09-11 150229" src="https://github.com/user-attachments/assets/4b8107ad-b4c6-40a9-8b21-c788c7f80ac9" />
 
 
 ## Key Features
